@@ -19,15 +19,16 @@ Vamos a describir los principales ficheros que tienen que copiarse en la control
 >**_Cubotino_T_camera_OSXX.py_**: Gestión de la cámara en versión XX de sistema (OS 10 (Buster) o OS 11 (Bulleye))
 
 >**_Cubotino_T_pigpiod.py_**: Para / arranca pigpiod al arranque del robot
-Stop / start pigpiod at robot start
-From 12th October 2023
-Cubotino_T_settings.txt
-Json file with settings for Cubotino_T.py script
-Default values, to start the tuning
-Cubotino_T_settings_AF.txt
-Optimized values for my robot
-Cubotino_T_servo_settings.txt
-Json file with settings for Cubotino_T_servos.py script
+
+**Ficheros de configuración:**
+
+> Fichero JSON con la configuración para script _Cubotino_T.py_:
+>> **_Cubotino_T_settings.txt_**: Valores por defecto para empezar el ajuste
+>> **_Cubotino_T_settings_AF.txt: Valores optimizados para el robot
+
+> Fichero JSON con la configuración del script _Cubotino_T_servos.py_:
+>> **_Cubotino_T_servo_settings.txt_**: Valores por defecto para empezar el ajuste del servo
+Json file with settings for  script
 Default values, to start the tuning
 Cubotino_T_servo_settings_AF.txt
 Optimized values for my robot
