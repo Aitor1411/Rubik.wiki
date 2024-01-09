@@ -27,7 +27,7 @@ Vamos a describir los principales ficheros que tienen que copiarse en la control
 > Fichero JSON con la configuración para script _Cubotino_T.py_:
 >> **_Cubotino_T_settings.txt_**: Valores por defecto para empezar el ajuste
 
->> **_Cubotino_T_settings_AF.txt: Valores optimizados para el robot
+>> **_Cubotino_T_settings_AF.txt_**: Valores optimizados para el robot
 
 > Fichero JSON con la configuración del script _Cubotino_T_servos.py_:
 >> **_Cubotino_T_servo_settings.txt_**: Valores por defecto para empezar el ajuste del servo
