@@ -1,5 +1,7 @@
 > **_Cubotino_T.py_**: Script principal del robot 
+
 > **_Cubotino_T_moves.py_**: Traduce la solución del cube en movimientos del robot (notación Singmaster)
+
 Cubotino_T_servos.py | Manages the servos
 Cubotino_T_set_picamera_gain.py | Manages the Camera gains settings
 Used with OS 10 (Buster)
