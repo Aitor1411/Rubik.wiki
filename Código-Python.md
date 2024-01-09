@@ -24,13 +24,13 @@ Vamos a describir los principales ficheros que tienen que copiarse en la control
 
 > Fichero JSON con la configuración para script _Cubotino_T.py_:
 >> **_Cubotino_T_settings.txt_**: Valores por defecto para empezar el ajuste
+
 >> **_Cubotino_T_settings_AF.txt: Valores optimizados para el robot
 
 > Fichero JSON con la configuración del script _Cubotino_T_servos.py_:
 >> **_Cubotino_T_servo_settings.txt_**: Valores por defecto para empezar el ajuste del servo
-Json file with settings for  script
-Default values, to start the tuning
-Cubotino_T_servo_settings_AF.txt
-Optimized values for my robot
-Cubotino_T_bash.sh
-Bash file to start-up the robot script automatically after Rpi boots
+>> **_Cubotino_T_servo_settings_AF.txt_**: Valores optimizados para el robot
+
+SCRIPTS
+
+> **_Cubotino_T_bash.sh_**: Fichero **_bash_** para inicializar el script del robot automáticamente despues de que RPI arranque
