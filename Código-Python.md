@@ -8,19 +8,19 @@ Vamos a describir los principales ficheros que tienen que copiarse en la control
 
 > **_Cubotino_T_servos.py_**: Gestiona los servos del robot
 
-> **_Cubotino_T_set_picamera_gain.py:**:  Gestiona los ajustes de ganancia de la cámara (usando en OS10 Buster)
+> **_Cubotino_T_set_picamera_gain.py_**:  Gestiona los ajustes de ganancia de la cámara (usando en OS10 Buster)
 
 > **_Cubotino_T_Logo_265x212_BW.jpg_**: Logo de Cubotino para mostrar en la pantalla
 
->**_Cubotino_T_display.py_**: Gestión de la pantalla del Cubotino
+> **_Cubotino_T_display.py_**: Gestión de la pantalla del Cubotino
 
->**_Cubotino_T_servos_GUI.py_**: Interfaz para ayudar en la configuración de los servos y la cámara
+> **_Cubotino_T_servos_GUI.py_**: Interfaz para ayudar en la configuración de los servos y la cámara
 
->**_get_macs_AF.py_**: Chequea la dirección RPI MAC para ajustarse a diferentes configuraciones en diferentes robots
+> **_get_macs_AF.py_**: Chequea la dirección RPI MAC para ajustarse a diferentes configuraciones en diferentes robots
 
->**_Cubotino_T_camera_OSXX.py_**: Gestión de la cámara en versión XX de sistema (OS 10 (Buster) o OS 11 (Bulleye))
+> **_Cubotino_T_camera_OSXX.py_**: Gestión de la cámara en versión XX de sistema (OS 10 (Buster) o OS 11 (Bulleye))
 
->**_Cubotino_T_pigpiod.py_**: Para / arranca pigpiod al arranque del robot
+> **_Cubotino_T_pigpiod.py_**: Para / arranca pigpiod al arranque del robot
 
 **CONFIGURACIÓN:**
 
