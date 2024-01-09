@@ -1,5 +1,7 @@
 Vamos a describir los principales ficheros que tienen que copiarse en la controladora (Raspberry Pi) en la carpeta `/home/pi/cubotino/src`
 
+**CODIGO PYTHON**
+
 > **_Cubotino_T.py_**: Script principal del robot 
 
 > **_Cubotino_T_moves.py_**: Traduce la solución del cubo en movimientos del robot (notación Singmaster)
@@ -20,7 +22,7 @@ Vamos a describir los principales ficheros que tienen que copiarse en la control
 
 >**_Cubotino_T_pigpiod.py_**: Para / arranca pigpiod al arranque del robot
 
-**Ficheros de configuración:**
+**CONFIGURACIÓN:**
 
 > Fichero JSON con la configuración para script _Cubotino_T.py_:
 >> **_Cubotino_T_settings.txt_**: Valores por defecto para empezar el ajuste
@@ -31,6 +33,6 @@ Vamos a describir los principales ficheros que tienen que copiarse en la control
 >> **_Cubotino_T_servo_settings.txt_**: Valores por defecto para empezar el ajuste del servo
 >> **_Cubotino_T_servo_settings_AF.txt_**: Valores optimizados para el robot
 
-SCRIPTS
+**SCRIPTS**
 
 > **_Cubotino_T_bash.sh_**: Fichero **_bash_** para inicializar el script del robot automáticamente despues de que RPI arranque
