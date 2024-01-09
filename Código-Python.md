@@ -1,3 +1,5 @@
+Vamos a describir los principales ficheros que tienen que copiarse en la controladora (Raspberry Pi) en la carpeta `/home/pi/cubotino/src`
+
 > **_Cubotino_T.py_**: Script principal del robot 
 
 > **_Cubotino_T_moves.py_**: Traduce la solución del cube en movimientos del robot (notación Singmaster)
