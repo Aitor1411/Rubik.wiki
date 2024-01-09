@@ -11,9 +11,10 @@ En esta Wiki vamos a incorporar la documentación asociada a la práctica asocia
 Las carpetas del repositorio son las siguientes:
 
 _**docs**_ - Documentación inicial de la práctica
+
 **_code_** - Codigo recopilado
 
-	2.1 - Arakistech - Simulador web del cubo de Rubik
+	_Arakistech_ - Simulador web del cubo de Rubik
 
-	2.2 - cubotino-main - Código para incorporar al hardware para la gestión del cubo de Rubik
+	_cubotino-main_ - Código para incorporar al hardware para la gestión del cubo de Rubik
 
