@@ -1,4 +1,6 @@
-Las carpetas del repositorio son las siguientes:
+# Carpetas del repositorio
+
+Las carpetas de las que se compone el repositorio son las siguientes:
 
 **code** - Codigo recopilado
 
