@@ -2,6 +2,8 @@
 
 Las carpetas de las que se compone el repositorio son las siguientes:
 
+**Esquema** - Fichero JSON importable en easyEDA con el esquema eléctrico
+
 **code** - Codigo recopilado
 
 > **_Arakistech_** - Simulador web del cubo de Rubik
