@@ -1,14 +1,8 @@
-File
-Purpose
-Notes
-Cubotino_T.py
-Main robot script
-Cubotino_T_moves.py
-Translates the cube solution (Singmaster notation) in robot moves
-Cubotino_T_servos.py
-Manages the servos
-Cubotino_T_set_picamera_gain.py
-Manages the Camera gains settings
+File | Purpose | Notes
+Cubotino_T.py | Main robot script | 
+Cubotino_T_moves.py | Translates the cube solution (Singmaster notation) in robot moves
+Cubotino_T_servos.py | Manages the servos
+Cubotino_T_set_picamera_gain.py | Manages the Camera gains settings
 Used with OS 10 (Buster)
 Cubotino_T_Logo_265x212_BW.jpg
 Cubotino logo, plot on display
