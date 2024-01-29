@@ -3,4 +3,4 @@
 3. [Código fuente](https://github.com/Aitor1411/Rubik/wiki/Codigo-fuente)
 4. [Algoritmos aplicados](https://github.com/Aitor1411/Rubik/wiki/4.-Algoritmos-aplicados)
 5. Imágenes y enlace a documentación multimedia
-6. [Tablas, información sobre pruebas y validación](url)
+6. [Tableau como herramienta de visualización de datos]()
