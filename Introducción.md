@@ -9,3 +9,4 @@ Dentro de estos conceptos hablaremos sobre la notación que utilizaremos (Singma
 El cubo consta de un total de 6 caras: Cara U (Up), cara F (Front), cara R (Right), cara D (Down), cara B (Back) y cara L (Left).
 
 ![Figura 1: Notación de las caras de un cubo de Rubik](https://github.com/Aitor1411/Rubik/assets/155981472/c1ee9c66-05de-4f36-a0ca-4d92d8926e34)
+_Figura 1: Notación de las caras de un cubo de Rubik_
