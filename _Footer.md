@@ -1,6 +1,10 @@
 # ARCHIVOS 3D 
 ### PUNTO DE PARTIDA  
-y de es
+Partiendo de los modelos 3D .step de las partes que componen el conjunto se utilizó FreeCad para realizar el ensamblaje. 
+###Blender 
+Tras realiza el ensamblaje se exporto como .obj para ser editado y animado en Blender. Mediante esta aplicación se dio color e iluminación a cada parte que compone el conjunto obteniendo el resultado que se puede observar en la Figura 1. 
+ 
+
 
 # MODELO EN AR 
 Acudiendo al directorio https://nereadj.github.io/AR/ se abrirá la cámara de tu dispositivo. Poniendo en pantalla la imagen que se muestra a continuación dispondrás de una visión del modelo 3D en tu móvil o PC. 
