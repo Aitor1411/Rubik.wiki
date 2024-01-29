@@ -2,9 +2,14 @@
 ### PUNTO DE PARTIDA  
 Partiendo de los modelos 3D .step de las partes que componen el conjunto se utilizó FreeCad para realizar el ensamblaje. 
 ###Blender 
-Tras realiza el ensamblaje se exporto como .obj para ser editado y animado en Blender. Mediante esta aplicación se dio color e iluminación a cada parte que compone el conjunto obteniendo el resultado que se puede observar en la Figura 1. 
+Tras realiza el ensamblaje se exporto como .obj para ser editado y animado en Blender. Mediante esta aplicación se dio color e iluminación a cada parte que compone el conjunto obteniendo el resultado que se puede observar en la siguiente imagen: 
  
 ![Figura 1: Render del modelo 3D obtenido en Blender](https://github.com/Aitor1411/Rubik/blob/main/ARCHIVOS%203D/Imagen1.png)
+
+Como se puede observar también se opto por añadir un modelo 3D de un cubo de Rubik. De este modo, se pretende enseñar la ubicación y posicionamiento que deberían llevar todos los componentes en un modelo real. 
+
+### Animaciones 
+
 
 # MODELO EN AR 
 Acudiendo al directorio https://nereadj.github.io/AR/ se abrirá la cámara de tu dispositivo. Poniendo en pantalla la imagen que se muestra a continuación dispondrás de una visión del modelo 3D en tu móvil o PC. 
