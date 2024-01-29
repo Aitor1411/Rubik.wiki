@@ -3,4 +3,6 @@
 3. [Código fuente](https://github.com/Aitor1411/Rubik/wiki/Codigo-fuente)
 4. [Algoritmos aplicados](https://github.com/Aitor1411/Rubik/wiki/4.-Algoritmos-aplicados)
 5. Imágenes y enlace a documentación multimedia
-6. [Tableau como herramienta de visualización de datos]()
+6. [Tableau como herramienta de visualización de datos](TABLEAU RUBIK
+
+Pincha [aquí](https://public.tableau.com/views/Ejercicio2_17048864676510/Dashboard1?:language=es-ES&publish=yes?:showVizHome=no#1)
