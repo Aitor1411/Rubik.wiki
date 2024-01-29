@@ -7,6 +7,7 @@ _`Figura 1: Ernő Rubik sujetando un cubo de Rubik`_
 
 # Conceptos teóricos 
 Vamos a incorporar los conceptos teóricos básicos sobre el cubo de Rubik para contextualizar la práctica realizada en la asignatura de Tecnologías Industriales del profesor Ivan Arakistain dentro del Master de Digital Manufacturing.
+
 Dentro de estos conceptos hablaremos sobre la notación que utilizaremos (Singmaster) dado que la misma es la más ampliamente utilizada en entornos de cubo de Rubik.
 El cubo consta de un total de 6 caras: Cara U (Up), cara F (Front), cara R (Right), cara D (Down), cara B (Back) y cara L (Left).
 
@@ -65,3 +66,41 @@ De igual modo, se asignan las letras M (Middle), E (Equator) y S (Standing) para
 ![image](https://github.com/Aitor1411/Rubik/assets/155981472/5566777c-b42f-4cbf-8a38-96b55be3f5ee)
 
 _`Figura 12: Rotaciones de nivel intermedio`_
+
+También se pueden realizar giros que involucren a dos niveles, que reciben la misma notación que las rotaciones de una cara, pero en minúscula. Estos giros serían lo mismo que girar una cara y posteriormente realizar una rotación del cubo.
+
+![image](https://github.com/Aitor1411/Rubik/assets/155981472/c3c056bf-5bf0-4a12-a7d4-c9871f9ed611)
+
+_`Figura 13: Rotaciones de 2 niveles`_
+
+Por último, se puede indicar un giro de 180 grados. O lo que es lo mismo, dos giros de 90 grados seguidos, añadiendo el número dos después de la letra que indica el giro. Cabe destacar que un giro de 180 grados U2 sería lo mismo que realizar un giro U’2, puesto que el cubo acabaría en el mismo estado. No tiene sentido realizar giros de más de 180 grados, como por ejemplo el giro U3 de 270 grados, ya que esto sería lo mismo que realizar el giro U’, con la diferencia de tener que realizar tres giros de 90 grados frente a un único giro, por lo que solo se realizarán giros de 90 o 180 grados. Un giro de 360 grados dejaría el cubo en el mismo estado en el que se encontraba antes de realizar el giro.
+
+![image](https://github.com/Aitor1411/Rubik/assets/155981472/ab557226-7d7e-44f5-af55-26544f205154)
+_`Figura 14: Rotaciones de cara de 2 giros`_
+
+## Notación de las piezas 
+Anteriormente se nombraron las tres piezas que forman el cubo: centros, aristas y esquinas. Las únicas piezas que pertenecen solamente a una cara, y por lo tanto tiene un único color, serían los centros. Mientras tanto, las aristas pertenecen a dos caras, por lo que se componen de dos colores, y las esquinas, a tres caras y se componen de tres colores.
+
+Para identificar cada pieza del cubo, se le asignan las letras que identifican a las caras a las que pertenece esa pieza. Por ello, los centros se nombrarían con una única letra, las aristas con dos letras y las esquinas con tres letras.
+
+![image](https://github.com/Aitor1411/Rubik/assets/155981472/6e1ef73b-a518-40a5-8d04-48cd4a835a89)
+
+_`Figura 15: Notación de las piezas`_
+
+![image](https://github.com/Aitor1411/Rubik/assets/155981472/26a4797a-125a-4010-b6b7-e455d3baadf8)
+
+_`Figura 16: Notación de las piezas 2`_
+
+## Solución del Cubo 
+Existe una gran variedad de métodos para resolver el cubo. Todos ellos presentan diferentes niveles de dificultad y cada uno tiene sus ventajas e inconvenientes. Hay métodos pensados para realizar speedcubing, métodos con un número muy bajo o alto de algoritmos, o incluso métodos para resolver el cubo a ciegas. El método más común para iniciarse en el proceso de resolver el cubo sería el método principiantes, que consta de siete pasos.
+
+La decisión de qué método escoger para llevar a cabo el proyecto no es sencilla. Lo ideal sería recurrir a algoritmos de búsqueda como podría ser el algoritmo A estrella que nos devolvería siempre la solución óptima (aquella con menos cantidad de giros), la cual se ha demostrado que conlleva menos de 20 movimientos en cualquiera de los casos posibles.
+
+Se conoce como número de Dios (God’s number) al número máximo de movimientos requeridos para resolver cualquiera de las 43.252.003.274.489.856.000 combinaciones del cubo de rubik [7]. Esta cifra ha ido variando a lo largo del tiempo. En 1981 se estimó que el número de movimientos necesarios eran 52, y se fue reduciendo hasta 22 en 2008. Sin embargo, el profesor matemático David Breyer Singmaster tenía la teoría de que esta cifra se podía reducir hasta 20 movimientos. Fue en 2010 cuando un grupo de investigadores utilizó una enorme cantidad de potencia de cómputo proporcionada por Google para demostrar que la teoría de Singmaster era cierta: el número de Dios es 20. Para ello se examinaron todas las posiciones posibles del cubo de rubik, las cuales pasaban de ser más de 43 trillones a solo 55.882.296, ya que la gran mayoría de posiciones eran matemáticamente equivalentes por cuestiones de simetría y cobertura de conjuntos. A partir de todas estas configuraciones, buscaron todas las soluciones posibles, descartando aquellas que excedían los 20 movimientos. En total necesitaron 35 años de CPU, siendo un año de CPU la cantidad de trabajo de cómputo realizado por una máquina de un GFLOP en un año de servicio dedicado (8.760 horas).
+En el siguiente gráfico se puede ver cómo ha evolucionado este número de Dios:
+![image](https://github.com/Aitor1411/Rubik/assets/155981472/432e0273-68aa-44a1-9091-575227a9218d)
+
+_`Figura 17: Evolución del número de Dios`_
+
+Aquel algoritmo que solucione el cubo en el menor número de giros posibles es conocido como el algoritmo de Dios. Este algoritmo siempre devolverá un número de giros menor o igual que el número de Dios.
+Vamos a continuación a describir algunos algoritmos y seleccionar uno de ellos para el desarrollo de la lógico del robot.
