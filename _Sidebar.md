@@ -4,3 +4,4 @@
 4. [Algoritmos aplicados](https://github.com/Aitor1411/Rubik/wiki/4.-Algoritmos-aplicados)
 5. Imágenes y enlace a documentación multimedia
 6. [Tableau como herramienta de visualización de datos](https://public.tableau.com/views/Ejercicio2_17048864676510/Dashboard1?:language=es-ES&publish=yes?:showVizHome=no#1) 
+7. [Código fuente de la aplicación web de control remoto](https://codepen.io/Milena-Gaitan/pen/YzgYOqd)
