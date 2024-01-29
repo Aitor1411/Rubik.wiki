@@ -14,6 +14,8 @@ Como se puede observar también se opto por añadir un modelo 3D de un cubo de R
  
 Utilizando las herramientas que ofrece el programa de Blender se han realizado animaciones que simulan el movimiento del Robot Cubo de Rubik, así como del cubo de Rubik. En el video que aparece a continuación se puede observar como cuando el brazo se eleva voltea las caras del cubo y cuando la base que lo sujeta gira, la cara inferior que esta en contracto con esta gira a la vez. 
 
+ARCHIVOS 3D/VID_20240129_161229.mp4
+
 
 # MODELO EN AR 
 Acudiendo al directorio https://nereadj.github.io/AR/ se abrirá la cámara de tu dispositivo. Poniendo en pantalla la imagen que se muestra a continuación dispondrás de una visión del modelo 3D en tu móvil o PC. 
