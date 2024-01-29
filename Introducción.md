@@ -1,0 +1,3 @@
+El Cubo de Rubik es un rompecabezas tridimensional creado por Ernő Rubik en 1974. Consta de seis caras, cada una compuesta por nueve pequeños cuadrados de colores sólidos. El objetivo es mezclar los colores y luego restaurar el cubo a su estado original mediante giros de las caras. Este desafío ha capturado la imaginación de personas de todas las edades y se ha convertido en un ícono reconocido mundialmente, no solo como un juego, sino también como un símbolo de la creatividad y la resolución de problemas.
+
+![image](https://github.com/Aitor1411/Rubik/assets/155981472/ac44d637-9c95-412b-b24a-ec2ad6fd42a0)
